@@ -1,0 +1,15 @@
+Receipt Number 8970 Name SHRIY ASH AKHIL
+Receipt Date 05-Jun-2026 Application Number/Register  Number 2023073765/23BCE10547
+Payment Year 4 Campus Bhopal
+Program Name BTECH-Computer Science and Engineering
+College Fees
+S.No Description Amount
+1 Tuition Fees 203,500.00
+Grand Total : ₹  203,500.00
+(Rupees Two Lakh Three Thousand Five Hundr ed only)
+Payment Details
+Payment Mode Bank Name DD No/Online Transaction Id. Amount
+Online Payment - 20260605210500000269620416054639694-2600071755 203,500.00
+Signature
+7/16/26, 1:33 AM VIT Bhopal - VTOP
+https://vtop.vitbhopal.ac.in/vtop/content 1/1

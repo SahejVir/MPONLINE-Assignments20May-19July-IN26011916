@@ -1,0 +1,31 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE config files
+.vscode/
+.idea/
+.DS_Store
+
+# Datasets (Do not push the raw dataset to GitHub)
+*.csv
+
+# Generated plot images
+*.png
+*.jpg
+*.jpeg
+
+# Streamlit specific
+.streamlit/

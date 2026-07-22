@@ -1,0 +1,17 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# RL Specific
+rl_logs/
+*.zip
+
+# Generated plots
+*.png

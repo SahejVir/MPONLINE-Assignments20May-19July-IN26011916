@@ -1,0 +1,19 @@
+AmountReceipt Number 64003 Name SHRIY ASH AKHIL
+Receipt Date 13-Feb-2026 Application Number/Register  Number 2023073765/23BCE10547
+Payment Year 4 Campus Bhopal
+Program Name BTECH-Computer Science and Engineering
+GST  Number abc
+S.No Description Amount
+1 PAT Registration Internal 6,780.00
+Tax
+S.No Description
+1 CGST 610.00
+2 SGST 610.00
+Grand Total : ₹  8,000.00
+(Rupees Eight Thousand only)
+Payment Details
+Payment Mode Bank Name DD No/Online Transaction Id. Amount
+Online Payment - 27282774068 8,000.00
+Signature
+7/16/26, 1:32 AM VIT Bhopal - VTOP
+https://vtop.vitbhopal.ac.in/vtop/content 1/1

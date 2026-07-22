@@ -1,0 +1,28 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE config files
+.vscode/
+.idea/
+
+# Datasets (Do not push raw data files)
+*.csv
+*.xlsx
+data/
+dataset/
+
+# NOTE: Model weights (*.pkl, *.joblib) are NOT ignored here 
+# because your Render deployment needs them to run the live web app!
